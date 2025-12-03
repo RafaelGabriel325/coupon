@@ -38,7 +38,7 @@ public class CouponResponseDTO {
     @JsonView(CouponView.GetAll.class)
     private Boolean deleted;
 
-    @JsonView({CouponView.Create.class, CouponView.GetAll.class})
+    @JsonView(CouponView.GetAll.class)
     private LocalDateTime createdAt;
 
     @JsonView(CouponView.GetAll.class)
